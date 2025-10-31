@@ -1,0 +1,67 @@
+{
+  "classes": [
+    {
+      "id": 1,
+      "image":"/image/trainer1.jpg",
+      "name": "Cardio Blast",
+      "time": "8:00 AM",
+      "instructor": "Jane Doe",
+      "description": "High-intensity cardio workout to burn fat."
+    },
+    {
+      "id": 2,
+      "image":"/image/trainer2.jpg",
+      "name": "Strength Training",
+      "time": "10:00 AM",
+      "instructor": "John Smith",
+      "description": "Build muscle and increase strength."
+    }
+  ],
+
+  "trainers": [
+    {
+      "id": 1,
+      "name": "Jane Doe",
+      "image": "/image/trainer1.jpg",
+      "bio": "Certified personal trainer specializing in weight loss and HIIT."
+    },
+    {
+      "id": 2,
+      "name": "John Smith",
+      "image": "/image/trainer2.jpg",
+      "bio": "Expert in strength and conditioning with over 10 years of experience."
+    },
+   { "id": 3, 
+     "name": "donald White",
+      "image": "/image/trainer3.jpg", 
+      "bio": "Yoga and meditation instructor focusing on mind-body connection." }
+  ],
+
+  "pricing": [
+    {
+      "id": 1,
+      "tier": "Basic",
+      "price": "$50/month",
+      "features": ["Access to gym floor", "Locker access"]
+    },
+    {
+      "id": 2,
+      "tier": "Premium",
+      "price": "$80/month",
+      "features": ["All Basic features", "Group classes", "Towel service"]
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "quote": "Amazing gym and Highly recommend.",
+      "author": "Sarah M."
+    },
+    {
+      "id": 2,
+      "quote": "The classes are fantastic and the equipment is top-notch.",
+      "author": "Mark R."
+    }
+  ]
+}
